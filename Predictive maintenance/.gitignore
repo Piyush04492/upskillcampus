@@ -1,0 +1,22 @@
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Dataset & Raw Downloads
+CMAPSS_Data.zip
+data/
+
+# Model outputs & results
+evaluation_results.csv
+*.png
